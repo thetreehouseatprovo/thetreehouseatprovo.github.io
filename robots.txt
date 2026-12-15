@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thetreehouseatprovo.github.io/sitemap.xml
