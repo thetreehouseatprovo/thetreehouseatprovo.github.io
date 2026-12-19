@@ -67,11 +67,12 @@
       <div class="wrap">
         <div class="kicker">Sign-ups</div>
         <h2 class="signups-title">Get <span>involved.</span></h2>
+        <p class="signup-hint">Tap a button to sign up 👇</p>
         <div class="signup-grid">
-          <button class="signup-btn" type="button" data-open-form="band">Band sign-up<span>Play a concert</span></button>
-          <button class="signup-btn" type="button" data-open-form="openmic">Open stage sign-up<span>Play a short set</span></button>
-          <button class="signup-btn" type="button" data-open-form="host">Host an event<span>Run your own night</span></button>
-          <button class="signup-btn" type="button" data-open-form="vendor">Vendor sign-up<span>Bring your business</span></button>
+          <button class="signup-btn" type="button" data-open-form="band">Band sign-up<span>Play a concert</span><em class="signup-cta">Tap to sign up →</em></button>
+          <button class="signup-btn" type="button" data-open-form="openmic">Open stage sign-up<span>Play a short set</span><em class="signup-cta">Tap to sign up →</em></button>
+          <button class="signup-btn" type="button" data-open-form="host">Host an event<span>Run your own night</span><em class="signup-cta">Tap to sign up →</em></button>
+          <button class="signup-btn" type="button" data-open-form="vendor">Vendor sign-up<span>Bring your business</span><em class="signup-cta">Tap to sign up →</em></button>
         </div>
         <details class="drop">
           <summary>How sign-ups work</summary>
@@ -111,12 +112,10 @@
       <div class="subpage-section" aria-labelledby="live-event-title">
         <h2 id="live-event-title">What’s coming up</h2>
         <div class="live-events" data-events-list="all" aria-live="polite"><p class="feed-status">Loading upcoming events…</p></div>
-        <details class="drop">
-          <summary>Full calendar</summary>
-          <div class="calendar-embed">
-            <iframe src="https://calendar.google.com/calendar/embed?src=thetreehouseatprovo%40gmail.com&ctz=America%2FDenver" style="border: 0" width="800" height="600" frameborder="0" scrolling="no" title="Tree House events calendar" loading="lazy"></iframe>
-          </div>
-        </details>
+        <h3 class="calendar-title">Full calendar</h3>
+        <div class="calendar-embed">
+          <iframe src="https://calendar.google.com/calendar/embed?src=thetreehouseatprovo%40gmail.com&ctz=America%2FDenver" style="border: 0" width="800" height="600" frameborder="0" scrolling="no" title="Tree House events calendar" loading="lazy"></iframe>
+        </div>
         <div class="feed-refresh"><span>Updates on Instagram.</span><button type="button" data-refresh-events>Refresh events</button></div>
       </div>
     </section>

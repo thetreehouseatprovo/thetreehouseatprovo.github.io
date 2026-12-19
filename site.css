@@ -512,3 +512,12 @@
 .big-ig { display: inline-flex; margin-bottom: 4px; font-size: 1.1rem; }
 @media (max-width: 760px) { .category-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 540px) { .signup-grid, .category-grid { grid-template-columns: 1fr; } .signup-btn { min-height: 96px; } }
+
+/* --- 2026-12-18 tweaks: obvious sign-up buttons, visible calendar --- */
+.signup-hint { margin: -8px 0 18px; font-size: 1.15rem; font-weight: 850; color: var(--lime, #d8ff43); }
+.signup-btn { border: 3px solid rgba(255,255,255,.65); box-shadow: 0 6px 0 rgba(0,0,0,.45), 0 18px 34px -10px rgba(139,92,246,.6); }
+.signup-btn:hover { transform: translateY(-3px); filter: brightness(1.12); }
+.signup-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0,0,0,.45), 0 10px 20px -10px rgba(139,92,246,.6); }
+.signup-btn:focus-visible { outline: 4px solid var(--lime, #d8ff43); outline-offset: 3px; }
+.signup-cta { margin-top: auto; padding: 8px 16px; border-radius: 999px; background: #fff; color: #111116; font-size: 1.05rem; font-style: normal; font-weight: 900; letter-spacing: .01em; }
+.calendar-title { margin: 34px 0 4px; font-size: clamp(1.5rem, 4vw, 2.1rem); letter-spacing: -.02em; }
