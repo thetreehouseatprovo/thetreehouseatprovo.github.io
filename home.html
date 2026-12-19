@@ -51,37 +51,32 @@
       <div class="hero-copy">
         <div class="kicker">Provo, Utah · Everyone’s invited</div>
         <h1 id="hero-title">Find your<br><span>people.</span></h1>
-        <p>Live music, game nights, parties, and community events. Tree House is a place to hang out, try something new, and feel part of it.</p>
+        <p>Free concerts &amp; events in Provo.</p>
         <div class="actions">
-          <a class="button" href="#schedule">Explore events <span aria-hidden="true">↓</span></a>
-          <a class="stage-cta" href="concerts.html#performers">Get on Stage ↗</a>
+          <a class="button" href="#signups">Sign up <span aria-hidden="true">↓</span></a>
+          <a class="stage-cta" href="#schedule">See events</a>
         </div>
       </div>
       <div class="hero-photo">
         <img src="assets/hero-treehouse-party.jpg" alt="Friends at a Tree House party with a hand-decorated Tree House pumpkin" fetchpriority="high">
-        <span class="photo-stamp">A good night at Tree House</span>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-inner">LIVE MUSIC <span>✳</span> GAME NIGHTS <span>✳</span> GOOD COMPANY <span>✳</span> PROVO, UTAH <span>✳</span> LIVE MUSIC <span>✳</span> GAME NIGHTS <span>✳</span> GOOD COMPANY</div>
-    </div>
-
-    <section class="perform" id="perform">
-      <div class="perform-inner wrap">
-        <div>
-          <div class="kicker">Take the stage</div>
-          <h2>Do your<br><span>thing.</span></h2>
+    <section class="perform signups" id="signups">
+      <span id="perform"></span>
+      <div class="wrap">
+        <div class="kicker">Sign-ups</div>
+        <h2 class="signups-title">Get <span>involved.</span></h2>
+        <div class="signup-grid">
+          <button class="signup-btn" type="button" data-open-form="band">Band sign-up<span>Play a concert</span></button>
+          <button class="signup-btn" type="button" data-open-form="openmic">Open stage sign-up<span>Play a short set</span></button>
+          <button class="signup-btn" type="button" data-open-form="host">Host an event<span>Run your own night</span></button>
+          <button class="signup-btn" type="button" data-open-form="vendor">Vendor sign-up<span>Bring your business</span></button>
         </div>
-        <div class="perform-copy">
-          <p>Want to perform, host an event, or bring your business to Tree House? There are lots of ways to join in. First-time performers are welcome—choose any form that fits what you have in mind.</p>
-        </div>
-        <div class="perform-forms">
-          <button class="stage-cta" type="button" data-open-form="band">Band sign-up</button>
-          <button class="stage-cta" type="button" data-open-form="host">Host an event</button>
-          <button class="stage-cta" type="button" data-open-form="openmic">Open stage sign-up</button>
-          <button class="stage-cta" type="button" data-open-form="vendor">Vendor sign-up</button>
-        </div>
+        <details class="drop">
+          <summary>How sign-ups work</summary>
+          <p>First-time performers are welcome. Pick the form that fits, fill it out, and we’ll get back to you.</p>
+        </details>
       </div>
       <div class="form-modal-overlay perform-form-modal" id="formModal" role="dialog" aria-modal="true" aria-labelledby="form-title">
         <div class="form-modal-container">
@@ -99,48 +94,39 @@
       </div>
     </section>
 
-    <section class="section wrap updates-section">
-      <div class="updates">
-        <div>
-          <div class="event-label">Upcoming dates & updates</div>
-          <h3>Keep up with what’s next.</h3>
-          <p>Event dates, details, and last-minute updates are posted on Instagram.</p>
-        </div>
-        <a class="button ig-button" href="https://www.instagram.com/TheTreeHouseAtProvo/" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.7" cy="6.3" r="1.4" fill="currentColor" stroke="none"/></svg>Follow @TheTreeHouseAtProvo on Instagram ↗</a>
+    <section class="section wrap categories" id="categories">
+      <div class="kicker">Events</div>
+      <h2 class="signups-title">Pick your <span>thing.</span></h2>
+      <div class="category-grid">
+        <a class="category-card" href="concerts.html"><img src="assets/concert.jpg" alt="" loading="lazy"><strong>Concerts</strong><span>Live music</span></a>
+        <a class="category-card" href="parties.html"><img src="assets/party-night.jpg" alt="" loading="lazy"><strong>Parties</strong><span>Games &amp; snacks</span></a>
+        <a class="category-card" href="game-nights.html"><img src="assets/game-night.jpg" alt="" loading="lazy"><strong>Game nights</strong><span>Board games</span></a>
+        <a class="category-card" href="service.html"><img src="assets/community-outdoors.jpg" alt="" loading="lazy"><strong>Service</strong><span>Help out</span></a>
+        <a class="category-card" href="temple-trips.html"><img src="assets/gallery-outing.jpg" alt="" loading="lazy"><strong>Temple trips</strong><span>Go together</span></a>
+        <a class="category-card" href="volunteer.html"><img src="assets/community-outdoors.jpg" alt="" loading="lazy"><strong>Volunteer</strong><span>Help run events</span></a>
       </div>
     </section>
 
     <section class="section wrap" id="schedule" style="padding-top:0">
       <div class="subpage-section" aria-labelledby="live-event-title">
-        <div class="event-label">Live from the events calendar</div>
         <h2 id="live-event-title">What’s coming up</h2>
         <div class="live-events" data-events-list="all" aria-live="polite"><p class="feed-status">Loading upcoming events…</p></div>
-        <div class="calendar-embed">
-          <iframe src="https://calendar.google.com/calendar/embed?src=thetreehouseatprovo%40gmail.com&ctz=America%2FDenver" style="border: 0" width="800" height="600" frameborder="0" scrolling="no" title="Tree House events calendar" loading="lazy"></iframe>
-        </div>
-        <div class="feed-refresh"><span>See Instagram for more updates.</span><button type="button" data-refresh-events>Refresh events</button></div>
-        <a class="card-link" href="events.html">See all events &amp; event categories <span>↗</span></a>
+        <details class="drop">
+          <summary>Full calendar</summary>
+          <div class="calendar-embed">
+            <iframe src="https://calendar.google.com/calendar/embed?src=thetreehouseatprovo%40gmail.com&ctz=America%2FDenver" style="border: 0" width="800" height="600" frameborder="0" scrolling="no" title="Tree House events calendar" loading="lazy"></iframe>
+          </div>
+        </details>
+        <div class="feed-refresh"><span>Updates on Instagram.</span><button type="button" data-refresh-events>Refresh events</button></div>
       </div>
     </section>
 
-
-    <section class="about wrap" id="about">
-      <div>
-        <div class="kicker">A little about us</div>
-        <h2>Made for<br>community.</h2>
-      </div>
-      <div class="about-copy">
-        <p>Tree House is a Provo hangout for people who want to spend time together—whether that means catching a live set, joining a game, meeting new people, or helping out on a service project.</p>
-        <p>Show up as you are. Bring a friend, or come meet someone new.</p>
-      </div>
-    </section>
-
-    <section class="instagram wrap">
-      <div>
-        <h3>See what’s happening at Tree House.</h3>
-        <p>Event announcements, photos, and updates from the community.</p>
-      </div>
-      <a class="button outline" href="https://www.instagram.com/TheTreeHouseAtProvo/" target="_blank" rel="noopener noreferrer">@TheTreeHouseAtProvo ↗</a>
+    <section class="section wrap" style="padding-top:0">
+      <a class="button ig-button big-ig" href="https://www.instagram.com/TheTreeHouseAtProvo/" target="_blank" rel="noopener noreferrer">Follow @TheTreeHouseAtProvo on Instagram ↗</a>
+      <details class="drop">
+        <summary>About Tree House</summary>
+        <p>A Provo hangout for live music, games, parties, and meeting new people. Show up as you are — bring a friend, or come meet someone new.</p>
+      </details>
     </section>
   </main>
 

@@ -491,3 +491,24 @@
   .calendar-embed { height: 480px; }
   .calendar-embed iframe { width: calc(100% / 1.15); height: calc(480px / 1.15); transform: scale(1.15); }
 }
+
+/* --- Simplified homepage (2026-12-18): big sign-ups, category cards, drop-downs --- */
+.signups { padding: 64px 0; }
+.signups-title { margin: 6px 0 26px; font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.02; letter-spacing: -.03em; }
+.signups-title span { color: var(--lime, #d8ff43); }
+.signup-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.signup-btn { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 120px; padding: 26px; border: 0; border-radius: 18px; color: #fff; background: var(--accent-gradient, linear-gradient(135deg,#8b5cf6,#ec4899)); font: inherit; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 900; text-align: left; cursor: pointer; box-shadow: 0 14px 30px -10px rgba(139,92,246,.55); transition: transform .2s, filter .2s; }
+.signup-btn span { font-size: 1rem; font-weight: 700; opacity: .85; }
+.signup-btn:hover { transform: translateY(-3px); filter: brightness(1.1); }
+.category-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.category-card { display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1px solid var(--card-border, rgba(255,255,255,.14)); border-radius: 18px; background: var(--card-bg, rgba(255,255,255,.03)); color: inherit; text-decoration: none; transition: transform .2s, border-color .2s; }
+.category-card:hover { transform: translateY(-4px); }
+.category-card img { width: 100%; height: 150px; object-fit: cover; border-radius: 12px; margin-bottom: 10px; }
+.category-card strong { font-size: 1.5rem; letter-spacing: -.02em; }
+.category-card span { color: var(--muted, #a7a3b5); font-weight: 700; }
+.drop { margin-top: 20px; border: 1px solid var(--card-border, rgba(255,255,255,.14)); border-radius: 14px; padding: 14px 18px; }
+.drop summary { cursor: pointer; font-weight: 850; font-size: 1.05rem; }
+.drop p { color: var(--muted, #a7a3b5); line-height: 1.65; }
+.big-ig { display: inline-flex; margin-bottom: 4px; font-size: 1.1rem; }
+@media (max-width: 760px) { .category-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 540px) { .signup-grid, .category-grid { grid-template-columns: 1fr; } .signup-btn { min-height: 96px; } }
