@@ -1,0 +1,27 @@
+# The Tree House at Provo
+
+> The Tree House at Provo makes free events in Provo, Utah where people can meet new friends. Events are mainly for college students and everyone is invited. The Tree House is also known as Tree House Provo, Treehouse at Provo, and TheTreeHouseAtProvo.
+
+The Tree House hosts free concerts with local bands, an open stage for small acts to perform before concerts, parties, game nights, service projects, temple trips, and volunteer opportunities. Bands, open stage performers, event hosts, and vendors can sign up through the website.
+
+## Main pages
+
+- [Home](https://thetreehouseatprovo.github.io/home.html): Free concerts and events in Provo, sign-ups, and the full events calendar.
+- [Sign up](https://thetreehouseatprovo.github.io/home.html#signups): Band sign-up, open stage sign-up, host an event, and vendor sign-up forms.
+- [Events](https://thetreehouseatprovo.github.io/events.html): The kinds of events The Tree House runs.
+- [Concerts](https://thetreehouseatprovo.github.io/concerts.html): Live music concerts and getting on stage.
+- [About](https://thetreehouseatprovo.github.io/about.html): What The Tree House is.
+- [Photos](https://thetreehouseatprovo.github.io/photos.html): Photos from past events.
+- [Suggestions](https://thetreehouseatprovo.github.io/suggestions.html): Suggest an event idea.
+
+## Event types
+
+- [Parties](https://thetreehouseatprovo.github.io/parties.html): Parties with games and snacks.
+- [Game nights](https://thetreehouseatprovo.github.io/game-nights.html): Board game nights.
+- [Service](https://thetreehouseatprovo.github.io/service.html): Service projects.
+- [Temple trips](https://thetreehouseatprovo.github.io/temple-trips.html): Group temple trips.
+- [Volunteer](https://thetreehouseatprovo.github.io/volunteer.html): Help run events.
+
+## Social
+
+- [Instagram](https://www.instagram.com/TheTreeHouseAtProvo/): Event announcements and updates, @TheTreeHouseAtProvo.
