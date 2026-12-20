@@ -521,3 +521,10 @@
 .signup-btn:focus-visible { outline: 4px solid var(--lime, #d8ff43); outline-offset: 3px; }
 .signup-cta { margin-top: auto; padding: 8px 16px; border-radius: 999px; background: #fff; color: #111116; font-size: 1.05rem; font-style: normal; font-weight: 900; letter-spacing: .01em; }
 .calendar-title { margin: 34px 0 4px; font-size: clamp(1.5rem, 4vw, 2.1rem); letter-spacing: -.02em; }
+
+
+/* --- 2026-12-19: Instagram hero button, What we do --- */
+.hero-ig { min-height: 58px; padding: 16px 25px; border-radius: 14px; font-size: 1.05rem; }
+.what-we-do { padding: 64px 0 36px; }
+.what-we-do .signups-title { margin-bottom: 14px; }
+.what-we-do-text { margin: 0; max-width: 720px; color: #e2e6ef; font-size: clamp(1.35rem, 3vw, 1.9rem); font-weight: 700; line-height: 1.45; }
