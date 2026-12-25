@@ -528,3 +528,6 @@
 .what-we-do { padding: 64px 0 36px; }
 .what-we-do .signups-title { margin-bottom: 14px; }
 .what-we-do-text { margin: 0; max-width: 720px; color: #e2e6ef; font-size: clamp(1.35rem, 3vw, 1.9rem); font-weight: 700; line-height: 1.45; }
+
+/* --- 2026-12-25: Merry Christmas banner --- */
+.christmas-banner { padding: 14px 16px; text-align: center; font-size: clamp(1.4rem, 4vw, 2.2rem); font-weight: 900; letter-spacing: .02em; color: #fff; background: linear-gradient(90deg, #14532d, #b91c1c, #14532d); }
